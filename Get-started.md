@@ -42,9 +42,9 @@ services.AddScoped<ServerApi>();
 ```
 Or native usage:
 ```cs
-    IRestRequest<User> response = await _serverApi.GetUser(id)
-    response.Handler.RegisterCallback(HttpStatusCode.Forbidden, throw new Exception());
-    User user = await response.ExecuteAsync()
+    IRestRequest<User> request = await _serverApi.GetUser(id)
+    request.Handler.RegisterCallback(HttpStatusCode.Forbidden, throw new Exception());
+    User user = await request.ExecuteAsync()
 ```
 > ### Note
 > RestClient will throw UnhandledResponseException if you didn't handle http status code returned by the server. You can handle this case by any global exception filter and show global message to the user.
