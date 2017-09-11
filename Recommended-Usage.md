@@ -47,4 +47,4 @@ Or native usage:
     User user = await request.ExecuteAsync()
 ```
 > ### Note
-> RestClient will throw UnhandledResponseException if you didn't handle http status code returned by the server. You can handle this case by any global exception filter and show global message to the user.
+> RestClient will throw **UnhandledResponseException** if you didn't handle http status code returned by the server. You can handle this case by any global exception filter and show global message to the user.
